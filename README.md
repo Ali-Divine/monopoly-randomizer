@@ -26,7 +26,7 @@ simple ik but solves the issue for me hheheh
 ### Current Status
 * wokwi circuit diagram....donee
 * pin layout...............yuh
-* code?? 
+* code??........HELLL YEAAAAA
 * CAD
 * DO EXAM PREPP!!
 
