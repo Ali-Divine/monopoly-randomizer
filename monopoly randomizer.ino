@@ -34,9 +34,10 @@ void setup() {
     pinMode(btnchance, INPUT_PULLUP);
     pinMode(btnchest, INPUT_PULLUP);
     pinMode(btnroll, INPUT_PULLUP);
+    randomSeed(micros());
+    Wire.begin(21,22);
     lcd.init();
     lcd.backlight();
-    randomSeed(analogRead(34));
     lcd.setCursor(0,0);
     lcd.print("MONOPOLY CORE");
     lcd.setCursor(0, 1);

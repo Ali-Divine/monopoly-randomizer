@@ -1,0 +1,291 @@
+[
+  {
+    "added_include_path": "C:\\Users\\alinaqsh\\AppData\\Local\\Arduino15\\packages\\esp32\\hardware\\esp32\\4.0.0\\cores\\esp32"
+  },
+  {
+    "added_include_path": "C:\\Users\\alinaqsh\\AppData\\Local\\Arduino15\\packages\\esp32\\hardware\\esp32\\4.0.0\\variants\\esp32"
+  },
+  {
+    "compile": {
+      "source_path": "D:\\Desktop\\monopoly randomizer\\build\\sketch\\monopoly randomizer.ino.cpp.merged",
+      "depfile_path": "D:\\Desktop\\monopoly randomizer\\build\\sketch\\monopoly randomizer.ino.cpp.merged.libsdetect.d"
+    },
+    "compile_task": {
+      "args": [
+        "C:\\Users\\alinaqsh\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp-x32\\2512/bin/xtensa-esp32-elf-g++",
+        "-c",
+        "@C:\\Users\\alinaqsh\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp32-libs\\4.0.0/flags/cpp_flags",
+        "-w",
+        "-Os",
+        "-Werror=return-type",
+        "-w",
+        "-x",
+        "c++",
+        "-E",
+        "-CC",
+        "-DF_CPU=240000000L",
+        "-DARDUINO=10607",
+        "-DARDUINO_ESP32_DEV",
+        "-DARDUINO_ARCH_ESP32",
+        "-DARDUINO_BOARD=\"ESP32_DEV\"",
+        "-DARDUINO_VARIANT=\"esp32\"",
+        "-DARDUINO_PARTITION_default",
+        "-DARDUINO_HOST_OS=\"windows\"",
+        "-DARDUINO_FQBN=\"esp32:esp32:esp32\"",
+        "-DESP32=ESP32",
+        "-DCORE_DEBUG_LEVEL=0",
+        "-DARDUINO_RUNNING_CORE=1",
+        "-DARDUINO_EVENT_RUNNING_CORE=1",
+        "-DARDUINO_USB_CDC_ON_BOOT=0",
+        "@C:\\Users\\alinaqsh\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp32-libs\\4.0.0/flags/defines",
+        "-ID:\\Desktop\\monopoly randomizer",
+        "-iprefix",
+        "C:\\Users\\alinaqsh\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp32-libs\\4.0.0/include/",
+        "@C:\\Users\\alinaqsh\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp32-libs\\4.0.0/flags/includes",
+        "-IC:\\Users\\alinaqsh\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp32-libs\\4.0.0/qio_qspi/include",
+        "-IC:\\Users\\alinaqsh\\AppData\\Local\\Arduino15\\packages\\esp32\\hardware\\esp32\\4.0.0\\cores\\esp32",
+        "-IC:\\Users\\alinaqsh\\AppData\\Local\\Arduino15\\packages\\esp32\\hardware\\esp32\\4.0.0\\variants\\esp32",
+        "@D:\\Desktop\\monopoly randomizer\\build/build_opt.h",
+        "@D:\\Desktop\\monopoly randomizer\\build/file_opts",
+        "D:\\Desktop\\monopoly randomizer\\build\\sketch\\monopoly randomizer.ino.cpp.merged",
+        "-o",
+        "nul",
+        "-MMD",
+        "-MF",
+        "D:\\Desktop\\monopoly randomizer\\build\\sketch\\monopoly randomizer.ino.cpp.merged.libsdetect.d"
+      ]
+    }
+  },
+  {
+    "missing_include_h": "Wire.h"
+  },
+  {
+    "added_include_path": "C:\\Users\\alinaqsh\\AppData\\Local\\Arduino15\\packages\\esp32\\hardware\\esp32\\4.0.0\\libraries\\Wire\\src"
+  },
+  {
+    "compile": {
+      "source_path": "D:\\Desktop\\monopoly randomizer\\build\\sketch\\monopoly randomizer.ino.cpp.merged",
+      "depfile_path": "D:\\Desktop\\monopoly randomizer\\build\\sketch\\monopoly randomizer.ino.cpp.merged.libsdetect.d"
+    },
+    "compile_task": {
+      "args": [
+        "C:\\Users\\alinaqsh\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp-x32\\2512/bin/xtensa-esp32-elf-g++",
+        "-c",
+        "@C:\\Users\\alinaqsh\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp32-libs\\4.0.0/flags/cpp_flags",
+        "-w",
+        "-Os",
+        "-Werror=return-type",
+        "-w",
+        "-x",
+        "c++",
+        "-E",
+        "-CC",
+        "-DF_CPU=240000000L",
+        "-DARDUINO=10607",
+        "-DARDUINO_ESP32_DEV",
+        "-DARDUINO_ARCH_ESP32",
+        "-DARDUINO_BOARD=\"ESP32_DEV\"",
+        "-DARDUINO_VARIANT=\"esp32\"",
+        "-DARDUINO_PARTITION_default",
+        "-DARDUINO_HOST_OS=\"windows\"",
+        "-DARDUINO_FQBN=\"esp32:esp32:esp32\"",
+        "-DESP32=ESP32",
+        "-DCORE_DEBUG_LEVEL=0",
+        "-DARDUINO_RUNNING_CORE=1",
+        "-DARDUINO_EVENT_RUNNING_CORE=1",
+        "-DARDUINO_USB_CDC_ON_BOOT=0",
+        "@C:\\Users\\alinaqsh\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp32-libs\\4.0.0/flags/defines",
+        "-ID:\\Desktop\\monopoly randomizer",
+        "-iprefix",
+        "C:\\Users\\alinaqsh\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp32-libs\\4.0.0/include/",
+        "@C:\\Users\\alinaqsh\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp32-libs\\4.0.0/flags/includes",
+        "-IC:\\Users\\alinaqsh\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp32-libs\\4.0.0/qio_qspi/include",
+        "-IC:\\Users\\alinaqsh\\AppData\\Local\\Arduino15\\packages\\esp32\\hardware\\esp32\\4.0.0\\cores\\esp32",
+        "-IC:\\Users\\alinaqsh\\AppData\\Local\\Arduino15\\packages\\esp32\\hardware\\esp32\\4.0.0\\variants\\esp32",
+        "-IC:\\Users\\alinaqsh\\AppData\\Local\\Arduino15\\packages\\esp32\\hardware\\esp32\\4.0.0\\libraries\\Wire\\src",
+        "@D:\\Desktop\\monopoly randomizer\\build/build_opt.h",
+        "@D:\\Desktop\\monopoly randomizer\\build/file_opts",
+        "D:\\Desktop\\monopoly randomizer\\build\\sketch\\monopoly randomizer.ino.cpp.merged",
+        "-o",
+        "nul",
+        "-MMD",
+        "-MF",
+        "D:\\Desktop\\monopoly randomizer\\build\\sketch\\monopoly randomizer.ino.cpp.merged.libsdetect.d"
+      ]
+    }
+  },
+  {
+    "missing_include_h": "LiquidCrystal_I2C.h"
+  },
+  {
+    "added_include_path": "D:\\Documents\\Arduino\\libraries\\LiquidCrystal_I2C"
+  },
+  {
+    "compile": {
+      "source_path": "D:\\Desktop\\monopoly randomizer\\build\\sketch\\monopoly randomizer.ino.cpp.merged",
+      "depfile_path": "D:\\Desktop\\monopoly randomizer\\build\\sketch\\monopoly randomizer.ino.cpp.merged.libsdetect.d"
+    },
+    "compile_task": {
+      "args": [
+        "C:\\Users\\alinaqsh\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp-x32\\2512/bin/xtensa-esp32-elf-g++",
+        "-c",
+        "@C:\\Users\\alinaqsh\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp32-libs\\4.0.0/flags/cpp_flags",
+        "-w",
+        "-Os",
+        "-Werror=return-type",
+        "-w",
+        "-x",
+        "c++",
+        "-E",
+        "-CC",
+        "-DF_CPU=240000000L",
+        "-DARDUINO=10607",
+        "-DARDUINO_ESP32_DEV",
+        "-DARDUINO_ARCH_ESP32",
+        "-DARDUINO_BOARD=\"ESP32_DEV\"",
+        "-DARDUINO_VARIANT=\"esp32\"",
+        "-DARDUINO_PARTITION_default",
+        "-DARDUINO_HOST_OS=\"windows\"",
+        "-DARDUINO_FQBN=\"esp32:esp32:esp32\"",
+        "-DESP32=ESP32",
+        "-DCORE_DEBUG_LEVEL=0",
+        "-DARDUINO_RUNNING_CORE=1",
+        "-DARDUINO_EVENT_RUNNING_CORE=1",
+        "-DARDUINO_USB_CDC_ON_BOOT=0",
+        "@C:\\Users\\alinaqsh\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp32-libs\\4.0.0/flags/defines",
+        "-ID:\\Desktop\\monopoly randomizer",
+        "-iprefix",
+        "C:\\Users\\alinaqsh\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp32-libs\\4.0.0/include/",
+        "@C:\\Users\\alinaqsh\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp32-libs\\4.0.0/flags/includes",
+        "-IC:\\Users\\alinaqsh\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp32-libs\\4.0.0/qio_qspi/include",
+        "-IC:\\Users\\alinaqsh\\AppData\\Local\\Arduino15\\packages\\esp32\\hardware\\esp32\\4.0.0\\cores\\esp32",
+        "-IC:\\Users\\alinaqsh\\AppData\\Local\\Arduino15\\packages\\esp32\\hardware\\esp32\\4.0.0\\variants\\esp32",
+        "-IC:\\Users\\alinaqsh\\AppData\\Local\\Arduino15\\packages\\esp32\\hardware\\esp32\\4.0.0\\libraries\\Wire\\src",
+        "-ID:\\Documents\\Arduino\\libraries\\LiquidCrystal_I2C",
+        "@D:\\Desktop\\monopoly randomizer\\build/build_opt.h",
+        "@D:\\Desktop\\monopoly randomizer\\build/file_opts",
+        "D:\\Desktop\\monopoly randomizer\\build\\sketch\\monopoly randomizer.ino.cpp.merged",
+        "-o",
+        "nul",
+        "-MMD",
+        "-MF",
+        "D:\\Desktop\\monopoly randomizer\\build\\sketch\\monopoly randomizer.ino.cpp.merged.libsdetect.d"
+      ]
+    }
+  },
+  {
+    "missing_include_h": ""
+  },
+  {
+    "compile": {
+      "source_path": "C:\\Users\\alinaqsh\\AppData\\Local\\Arduino15\\packages\\esp32\\hardware\\esp32\\4.0.0\\libraries\\Wire\\src\\Wire.cpp",
+      "depfile_path": "D:\\Desktop\\monopoly randomizer\\build\\libraries\\Wire\\Wire.cpp.libsdetect.d"
+    },
+    "compile_task": {
+      "args": [
+        "C:\\Users\\alinaqsh\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp-x32\\2512/bin/xtensa-esp32-elf-g++",
+        "-c",
+        "@C:\\Users\\alinaqsh\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp32-libs\\4.0.0/flags/cpp_flags",
+        "-w",
+        "-Os",
+        "-Werror=return-type",
+        "-w",
+        "-x",
+        "c++",
+        "-E",
+        "-CC",
+        "-DF_CPU=240000000L",
+        "-DARDUINO=10607",
+        "-DARDUINO_ESP32_DEV",
+        "-DARDUINO_ARCH_ESP32",
+        "-DARDUINO_BOARD=\"ESP32_DEV\"",
+        "-DARDUINO_VARIANT=\"esp32\"",
+        "-DARDUINO_PARTITION_default",
+        "-DARDUINO_HOST_OS=\"windows\"",
+        "-DARDUINO_FQBN=\"esp32:esp32:esp32\"",
+        "-DESP32=ESP32",
+        "-DCORE_DEBUG_LEVEL=0",
+        "-DARDUINO_RUNNING_CORE=1",
+        "-DARDUINO_EVENT_RUNNING_CORE=1",
+        "-DARDUINO_USB_CDC_ON_BOOT=0",
+        "@C:\\Users\\alinaqsh\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp32-libs\\4.0.0/flags/defines",
+        "-ID:\\Desktop\\monopoly randomizer",
+        "-iprefix",
+        "C:\\Users\\alinaqsh\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp32-libs\\4.0.0/include/",
+        "@C:\\Users\\alinaqsh\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp32-libs\\4.0.0/flags/includes",
+        "-IC:\\Users\\alinaqsh\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp32-libs\\4.0.0/qio_qspi/include",
+        "-IC:\\Users\\alinaqsh\\AppData\\Local\\Arduino15\\packages\\esp32\\hardware\\esp32\\4.0.0\\cores\\esp32",
+        "-IC:\\Users\\alinaqsh\\AppData\\Local\\Arduino15\\packages\\esp32\\hardware\\esp32\\4.0.0\\variants\\esp32",
+        "-IC:\\Users\\alinaqsh\\AppData\\Local\\Arduino15\\packages\\esp32\\hardware\\esp32\\4.0.0\\libraries\\Wire\\src",
+        "-ID:\\Documents\\Arduino\\libraries\\LiquidCrystal_I2C",
+        "@D:\\Desktop\\monopoly randomizer\\build/build_opt.h",
+        "@D:\\Desktop\\monopoly randomizer\\build/file_opts",
+        "C:\\Users\\alinaqsh\\AppData\\Local\\Arduino15\\packages\\esp32\\hardware\\esp32\\4.0.0\\libraries\\Wire\\src\\Wire.cpp",
+        "-o",
+        "nul",
+        "-MMD",
+        "-MF",
+        "D:\\Desktop\\monopoly randomizer\\build\\libraries\\Wire\\Wire.cpp.libsdetect.d"
+      ]
+    }
+  },
+  {
+    "missing_include_h": ""
+  },
+  {
+    "compile": {
+      "source_path": "D:\\Documents\\Arduino\\libraries\\LiquidCrystal_I2C\\LiquidCrystal_I2C.cpp",
+      "depfile_path": "D:\\Desktop\\monopoly randomizer\\build\\libraries\\LiquidCrystal_I2C\\LiquidCrystal_I2C.cpp.libsdetect.d"
+    },
+    "compile_task": {
+      "args": [
+        "C:\\Users\\alinaqsh\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp-x32\\2512/bin/xtensa-esp32-elf-g++",
+        "-c",
+        "@C:\\Users\\alinaqsh\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp32-libs\\4.0.0/flags/cpp_flags",
+        "-w",
+        "-Os",
+        "-Werror=return-type",
+        "-w",
+        "-x",
+        "c++",
+        "-E",
+        "-CC",
+        "-DF_CPU=240000000L",
+        "-DARDUINO=10607",
+        "-DARDUINO_ESP32_DEV",
+        "-DARDUINO_ARCH_ESP32",
+        "-DARDUINO_BOARD=\"ESP32_DEV\"",
+        "-DARDUINO_VARIANT=\"esp32\"",
+        "-DARDUINO_PARTITION_default",
+        "-DARDUINO_HOST_OS=\"windows\"",
+        "-DARDUINO_FQBN=\"esp32:esp32:esp32\"",
+        "-DESP32=ESP32",
+        "-DCORE_DEBUG_LEVEL=0",
+        "-DARDUINO_RUNNING_CORE=1",
+        "-DARDUINO_EVENT_RUNNING_CORE=1",
+        "-DARDUINO_USB_CDC_ON_BOOT=0",
+        "@C:\\Users\\alinaqsh\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp32-libs\\4.0.0/flags/defines",
+        "-ID:\\Desktop\\monopoly randomizer",
+        "-iprefix",
+        "C:\\Users\\alinaqsh\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp32-libs\\4.0.0/include/",
+        "@C:\\Users\\alinaqsh\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp32-libs\\4.0.0/flags/includes",
+        "-IC:\\Users\\alinaqsh\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp32-libs\\4.0.0/qio_qspi/include",
+        "-IC:\\Users\\alinaqsh\\AppData\\Local\\Arduino15\\packages\\esp32\\hardware\\esp32\\4.0.0\\cores\\esp32",
+        "-IC:\\Users\\alinaqsh\\AppData\\Local\\Arduino15\\packages\\esp32\\hardware\\esp32\\4.0.0\\variants\\esp32",
+        "-IC:\\Users\\alinaqsh\\AppData\\Local\\Arduino15\\packages\\esp32\\hardware\\esp32\\4.0.0\\libraries\\Wire\\src",
+        "-ID:\\Documents\\Arduino\\libraries\\LiquidCrystal_I2C",
+        "@D:\\Desktop\\monopoly randomizer\\build/build_opt.h",
+        "@D:\\Desktop\\monopoly randomizer\\build/file_opts",
+        "D:\\Documents\\Arduino\\libraries\\LiquidCrystal_I2C\\LiquidCrystal_I2C.cpp",
+        "-o",
+        "nul",
+        "-MMD",
+        "-MF",
+        "D:\\Desktop\\monopoly randomizer\\build\\libraries\\LiquidCrystal_I2C\\LiquidCrystal_I2C.cpp.libsdetect.d"
+      ]
+    }
+  },
+  {
+    "missing_include_h": ""
+  }
+]

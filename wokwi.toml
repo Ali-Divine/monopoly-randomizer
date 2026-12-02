@@ -1,0 +1,4 @@
+[wokwi]
+version = 1
+firmware = "build/monopoly randomizer.ino.bin"
+elf = "build/monopoly randomizer.ino.elf"
