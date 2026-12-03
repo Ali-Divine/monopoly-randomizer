@@ -27,7 +27,7 @@ simple ik but solves the issue for me hheheh
 * wokwi circuit diagram....donee
 * pin layout...............yuh
 * code??........HELLL YEAAAAA
-* CAD
+* CAD.......LOCKED INNn
 * DO EXAM PREPP!!
 
 
