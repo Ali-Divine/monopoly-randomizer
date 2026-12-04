@@ -39,5 +39,12 @@ simple ik but solves the issue for me hheheh
 * CAD.......LOCKED INNn
 * DO EXAM PREPP!!.......EXAMSS ENDEDDD!!!!!!
 
+<img width="1493" height="717" alt="Screenshot 2026-12-04 235212" src="https://github.com/user-attachments/assets/88bcdb3c-300a-4a7b-b32e-0a23c2153743" />
+
+
+
+https://github.com/user-attachments/assets/8a01bcd9-32b3-4047-a915-9712ca352dee
+
+
 
 *cyaa laterr alligatorrr..RAWRR* 
