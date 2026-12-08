@@ -8,21 +8,21 @@ const int btnchest= 19;
 const int btnroll = 23;
 
 const char* chancecards[][2]= {
-    {"ADVANCE TO GO", "cOLLECT $200"},
+    {"ADVANCE TO GO", "COLLECT $200"},
     {"GO TO JAIL","DO NOT PASS GO"},
-    {"SPEEDING FINE", "PAY$15"},
+    {"SPEEDING FINE", "PAY $15"},
     {"CHAIRMAN BOARD", "PAY $50 EACH"},
     {"BUILDING LOAN", "COLLECT $150"},
-    { "BANK DIVIDED", "COLLECT $50"},
+    {"BANK DIVIDEND", "COLLECT $50"},
     {"POOR TAX", "PAY $15"}, //we taking money form the poor lol (i feel EVILLLLL)
-    {"TRiP TO HACKCLUB", "ADVANCE TO PHILY"} //stelle just gimme a free trip atp
+    {"TRIP TO HACKCLUB", "GO TO PHILLY!"} //stelle just gimme a free trip atp
 };
 const char* chestcards[][2] = {
     {"BANK ERROR", "COLLECT $200"},
     {"DOCTORS FEE", "PAY $50"},
     {"SALE OF STOCK", "GET $50"},
-    {"HOLDIDAY FUND", "MATURES +$100"},
-    {"TAX REFIUND", "COLLECT $20"},
+    {"HOLIDAY FUND", "MATURES +$100"},
+    {"TAX REFUND", "COLLECT $20"},
     {"HOSPITAL FEES", "PAY $100"},
     {"SCHOOL FEES", "PAY $50"}, //YO lowkey i think we should get money from school cuz wdym we have to pay to ruin our sleep schedule??
     {"SECOND PRIZE", "BEAUTY:+$10"}
@@ -34,7 +34,11 @@ void setup() {
     pinMode(btnchance, INPUT_PULLUP);
     pinMode(btnchest, INPUT_PULLUP);
     pinMode(btnroll, INPUT_PULLUP);
+#ifdef ESP32
+    randomSeed(esp_random());
+#else
     randomSeed(micros());
+#endif
     Wire.begin(21,22);
     lcd.init();
     lcd.backlight();
